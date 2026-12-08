@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.4.1
+
+- Blank template: `main.py` is now the single line `print("Hello, World!")`.
+
 ## 0.4.0
 
 - The default `uvSimple.pythonVersion` for new projects is now `3.14` (was `3.12`).

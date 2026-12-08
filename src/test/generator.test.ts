@@ -14,12 +14,7 @@ import {
 
 const templatesRoot = path.resolve(__dirname, '..', '..', 'templates');
 
-const MAIN_PY = `def main() -> None:
-    """Main entry point."""
-    print("Hello, World!")
-
-if __name__ == "__main__":
-    main()
+const MAIN_PY = `print("Hello, World!")
 `;
 
 test('validateProjectName', () => {

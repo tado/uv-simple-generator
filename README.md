@@ -67,12 +67,7 @@ Then install uv (see [Requirements](#requirements)) and run **uv: Create a new u
 No dependencies. `main.py`:
 
 ```python
-def main() -> None:
-    """Main entry point."""
-    print("Hello, World!")
-
-if __name__ == "__main__":
-    main()
+print("Hello, World!")
 ```
 
 ### Data Science
